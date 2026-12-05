@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "BloomSpace",
+    "slug": "bloomspace",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "backgroundColor": "#FFF0F5"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#FFF0F5"
+      }
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "BloomSpace needs access to your photos so you can choose a flower image.",
+          "cameraPermission": "BloomSpace needs camera access so you can take a flower photo.",
+          "microphonePermission": false
+        }
+      ],
+      "expo-notifications"
+    ]
+  }
+}
